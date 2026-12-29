@@ -1,0 +1,39 @@
+# Compiled Java files and build output
+*.class
+out/
+bin/
+build/
+target/
+
+# Package files (keep bundled JDBC driver in lib/)
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IntelliJ IDEA (user-specific files)
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/tasks.xml
+*.iws
+
+# Eclipse & VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs & crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini

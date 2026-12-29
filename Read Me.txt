@@ -1,0 +1,29 @@
+Hospital Management System Project
+
+### Description
+This project is a terminal-based Hospital Management System implemented in Java using Object-Oriented Programming (OOP) principles. It uses text files for data storage and processing.
+
+### Important Notes
+1. **Default File Paths**:
+   - All file paths in this project are currently set to use the `F` drive (e.g., `F:\ProjectName\Files\`).
+   - If the project is moved to another drive (e.g., `C`, `D`, or `E`), an `IOException` may occur because the specified paths will no longer be valid.
+
+2. **To Avoid IOExceptions**:
+   - Locate and update all file paths in the code to reflect the new drive or directory where the project is stored.
+   - Example:
+     ```java
+     // Default Path:
+     String filePath = "F:\\OOP Project\\Code\\TextFiles\\UserTextFiles\\patientID.txt";
+     
+     // Updated Path (if moved to D drive):
+     String filePath = "D:\\OOP Project\\Code\\TextFiles\\UserTextFiles\\patientID.txt";
+     ```
+   - You can use `Ctrl+F` in your IDE to search for and update occurrences of `F:\`.
+
+
+### Usage
+- Ensure the paths are updated correctly before running the project on a different drive.
+- Once the paths are updated, the system will work without issues.
+
+### Support
+For further assistance, contact the developer at: [sani.rahman0191@gmail.com]
